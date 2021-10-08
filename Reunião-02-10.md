@@ -1,0 +1,1 @@
+Reunião formal Cancelada. Assuntos discutidos no grupo via WhatsApp.
