@@ -1,0 +1,1 @@
+Reunião realizada via grupo teams. Cronograma com as sprints do projeto criado, avaliado e disponibilizado.
